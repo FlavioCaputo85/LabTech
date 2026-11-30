@@ -2,6 +2,7 @@
 const T = {
   en: {
     n_home: "Home",
+    n_path: "Path",
     n_train: "Training",
     n_prog: "Profile",
     n_lvl: "Level",
@@ -48,8 +49,8 @@ const T = {
     f_con: "Contact",
     who: "Signed in as",
     who_n: "Guest. Log in to see your name here.",
-    sub: "Learn it. *Practice it.* *Master it.*",
-    b_prac: "Start Practicing",
+    sub: "Learn it. *Practice it.* *Level up.*",
+    b_prac: "Start the Path",
     b_disc: "Discover Your Level",
     i_h: "One language. *Endless* possibilities.",
     i_1: "Every *click.*",
@@ -118,7 +119,7 @@ const T = {
     p_all: "All exercises completed. Great work!",
     p_note:
       "Progress is stored only in this browser (localStorage). No account or backend yet.",
-    foot: "JS Motion Lab · Don't just learn JavaScript. Build the instinct to think in code.",
+    foot: "LabTech · Practice, level up and build the instinct to think in code.",
     nolvl: "Not assessed",
     tp: {
       var: "Variables",
@@ -131,6 +132,7 @@ const T = {
   },
   pt: {
     n_home: "Início",
+    n_path: "Trilha",
     n_train: "Treino",
     n_prog: "Perfil",
     n_lvl: "Nível",
@@ -178,8 +180,8 @@ const T = {
     f_con: "Contato",
     who: "Conectado como",
     who_n: "Visitante. Entre para ver seu nome aqui.",
-    sub: "Aprenda. *Pratique.* *Domine.*",
-    b_prac: "Começar a Praticar",
+    sub: "Aprenda. *Pratique.* *Evolua.*",
+    b_prac: "Começar a Trilha",
     b_disc: "Descubra Seu Nível",
     i_h: "Uma linguagem. Possibilidades *infinitas.*",
     i_1: "Cada *clique.*",
@@ -248,7 +250,7 @@ const T = {
     p_all: "Todos os exercícios concluídos. Ótimo trabalho!",
     p_note:
       "O progresso fica salvo apenas neste navegador (localStorage). Ainda não há conta nem backend.",
-    foot: "JS Motion Lab · Não apenas aprenda JavaScript. Desenvolva o instinto de pensar em código.",
+    foot: "LabTech · Pratique, evolua e desenvolva o instinto de pensar em código.",
     nolvl: "Não avaliado",
     tp: {
       var: "Variáveis",
@@ -473,7 +475,7 @@ const TOPIC_CAT = {
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
 let S = {
-  lang: "en",
+  lang: "pt",
   theme: "dark",
   user: "",
   act: {},
@@ -486,11 +488,11 @@ let S = {
   weak: [],
 };
 try {
-  Object.assign(S, JSON.parse(localStorage.getItem("jsml") || "{}"));
+  Object.assign(S, JSON.parse(localStorage.getItem("labtech") || localStorage.getItem("jsml") || "{}"));
 } catch (e) {}
 const save = () => {
   try {
-    localStorage.setItem("jsml", JSON.stringify(S));
+    localStorage.setItem("labtech", JSON.stringify(S));
   } catch (e) {}
 };
 const tr = (k) => T[S.lang][k] ?? T.en[k] ?? k,
@@ -555,11 +557,11 @@ addEventListener(
   { passive: true },
 );
 const words = [
-    "java\nScript",
-    "practice\nit.",
-    "build\nit.",
-    "think\nin code.",
-    "master\nit.",
+    "lab\nTech",
+    "pratique\nsempre.",
+    "suba\nde fase.",
+    "pense\nem código.",
+    "domine\ntudo.",
   ],
   tw = $("#tw");
 if (RM) tw.textContent = words[0];
@@ -990,7 +992,7 @@ let mode = "in",
   mx = -999,
   my = -999,
   pgNow = "home";
-const PG = ["home", "learn", "train", "level", "profile", "login"];
+const PG = ["home", "path", "learn", "train", "level", "profile", "login"];
 function route() {
   const p = location.hash.slice(2),
     pg = PG.includes(p) ? p : "home";
@@ -1120,7 +1122,7 @@ $("#lo").onclick = () => {
 };
 const U = () => {
   try {
-    return JSON.parse(localStorage.getItem("jsml_u") || "{}");
+    return JSON.parse(localStorage.getItem("labtech_u") || localStorage.getItem("jsml_u") || "{}");
   } catch (e) {
     return {};
   }
@@ -1154,7 +1156,7 @@ $("#lgGo").onclick = async () => {
     }
     u[e] = { n, h };
     try {
-      localStorage.setItem("jsml_u", JSON.stringify(u));
+      localStorage.setItem("labtech_u", JSON.stringify(u));
     } catch (x) {}
     S.user = n;
   } else {

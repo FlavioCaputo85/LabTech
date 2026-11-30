@@ -1,18 +1,19 @@
 :root {
-  --y: #f7df1e;
+  --brand: #2dd4bf;
+  --brand2: #8b5cf6;
   --ink: #111;
   --bg: #fff;
   --soft: #f5f5f5;
   --line: #e5e5e5;
-  --pale: #fbf9c6;
+  --pale: #d8f5f0;
   --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
 }
 :root[data-theme="dark"] {
   --ink: #f2f2f2;
-  --bg: #141414;
-  --soft: #1f1f1f;
-  --line: #363636;
-  --pale: #2a2808;
+  --bg: #0d1117;
+  --soft: #161b22;
+  --line: #30363d;
+  --pale: #0f2a2a;
   color-scheme: dark;
 }
 [data-p] {
@@ -67,11 +68,11 @@ h2 {
   margin-bottom: 14px;
 }
 :focus-visible {
-  outline: 3px solid var(--y);
+  outline: 3px solid var(--brand);
   outline-offset: 3px;
 }
 .hl {
-  background: linear-gradient(var(--y), var(--y)) 0 90%/0 0.55em no-repeat;
+  background: linear-gradient(var(--brand), var(--brand)) 0 90%/0 0.55em no-repeat;
   color: inherit;
   transition: background-size 0.9s 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
@@ -90,7 +91,7 @@ header {
   justify-content: space-between;
   padding: calc(10px + env(safe-area-inset-top, 0px)) 5vw 10px;
   background: var(--pale);
-  border-bottom: 6px solid var(--y);
+  border-bottom: 6px solid var(--brand);
   transform: translateY(-110%);
   transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
@@ -99,7 +100,7 @@ header.show {
 }
 .logo {
   background: #111;
-  color: var(--y);
+  color: var(--brand);
   font: 800 1.25rem var(--mono);
   padding: 7px 12px;
   text-decoration: none;
@@ -187,7 +188,7 @@ select {
 }
 #home path {
   fill: none;
-  stroke: var(--y);
+  stroke: var(--brand);
   stroke-width: 5;
   stroke-linecap: round;
   opacity: 0.45;
@@ -227,7 +228,7 @@ h1 {
   display: inline-block;
   width: 0.06em;
   height: 0.9em;
-  background: var(--y);
+  background: var(--brand);
   margin-left: 6px;
   vertical-align: -0.1em;
   animation: blink 1s steps(1) infinite;
@@ -266,7 +267,7 @@ h1 {
   content: "";
   position: absolute;
   inset: 0;
-  background: var(--y);
+  background: var(--brand);
   transform: translateX(-101%);
   transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
   z-index: -1;
@@ -282,7 +283,7 @@ h1 {
   transform: scale(0.97);
 }
 .btn.p {
-  background: var(--y);
+  background: var(--brand);
   color: #111;
 }
 .btn.p::before {
@@ -294,7 +295,7 @@ h1 {
 }
 .btn.p:hover,
 .btn.p:focus-visible {
-  color: var(--y);
+  color: var(--brand);
 }
 .btn:disabled {
   opacity: 0.4;
@@ -327,10 +328,10 @@ h1 {
   white-space: pre-wrap;
   min-height: 5.5em;
   overflow-x: auto;
-  border-left: 6px solid var(--y);
+  border-left: 6px solid var(--brand);
 }
 .k {
-  color: #f7df1e;
+  color: #2dd4bf;
 }
 .s {
   color: #9ece6a;
@@ -375,7 +376,7 @@ h1 {
   font-weight: 700;
 }
 .ok b {
-  background: var(--y);
+  background: var(--brand);
   color: #111;
   padding: 2px 8px;
 }
@@ -392,7 +393,7 @@ h1 {
   display: block;
   height: 100%;
   width: 0;
-  background: var(--y);
+  background: var(--brand);
   transition: width 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .opt {
@@ -413,9 +414,9 @@ h1 {
   transform: translateX(6px);
 }
 .opt.sel {
-  background: var(--y);
+  background: var(--brand);
   color: #111;
-  border-color: var(--y);
+  border-color: var(--brand);
 }
 .num {
   font-size: 5rem;
@@ -424,7 +425,7 @@ h1 {
 }
 .tag {
   display: inline-block;
-  background: var(--y);
+  background: var(--brand);
   color: #111;
   padding: 2px 10px;
   margin: 3px;
@@ -450,7 +451,7 @@ h1 {
 .chip.on,
 .chip:hover {
   border-color: var(--ink);
-  background: var(--y);
+  background: var(--brand);
   color: #111;
 }
 .ex {
@@ -487,7 +488,7 @@ h1 {
   background: var(--line);
 }
 .dif i.f {
-  background: var(--y);
+  background: var(--brand);
 }
 .done {
   width: 22px;
@@ -499,8 +500,8 @@ h1 {
   font-size: 0.8rem;
 }
 .done.d {
-  background: var(--y);
-  border-color: var(--y);
+  background: var(--brand);
+  border-color: var(--brand);
   color: #111;
 }
 #lab {
@@ -552,12 +553,12 @@ h1 {
 .ed textarea {
   background: transparent;
   color: transparent;
-  caret-color: var(--y);
+  caret-color: var(--brand);
   resize: none;
   outline: none;
 }
 .ed:focus-within {
-  box-shadow: inset 0 0 0 3px var(--y);
+  box-shadow: inset 0 0 0 3px var(--brand);
 }
 .acts {
   display: flex;
@@ -583,13 +584,13 @@ h1 {
 }
 @keyframes win {
   0% {
-    box-shadow: inset 0 0 0 0 var(--y);
+    box-shadow: inset 0 0 0 0 var(--brand);
   }
   40% {
-    box-shadow: inset 0 0 0 40px var(--y);
+    box-shadow: inset 0 0 0 40px var(--brand);
   }
   100% {
-    box-shadow: inset 0 0 0 0 var(--y);
+    box-shadow: inset 0 0 0 0 var(--brand);
   }
 }
 @keyframes shake {
@@ -638,7 +639,7 @@ nav a.act::after {
 }
 nav a.pill {
   background: #111;
-  color: var(--y);
+  color: var(--brand);
   padding: 6px 16px;
   border-radius: 99px;
   transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -685,7 +686,7 @@ nav a.pill::after {
   width: 240px;
   background: var(--bg);
   border: 2px solid var(--ink);
-  box-shadow: 6px 6px 0 var(--y);
+  box-shadow: 6px 6px 0 var(--brand);
   padding: 18px;
   display: grid;
   gap: 8px;
@@ -713,7 +714,7 @@ nav a.pill::after {
   transition: 0.25s;
 }
 .seg button[aria-pressed="true"] {
-  background: var(--y);
+  background: var(--brand);
   color: #111;
 }
 a,
@@ -723,7 +724,7 @@ select,
 .opt,
 .chip {
   cursor:
-    url("data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%23F7DF1E%22 stroke=%22%23111%22 stroke-width=%222%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2218%22 font-weight=%22bold%22 text-anchor=%22middle%22 font-family=%22monospace%22 fill=%22%23111%22%3E/%3C/text%3E%3C/svg%3E")
+    url("data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%232dd4bf%22 stroke=%22%23111%22 stroke-width=%222%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2218%22 font-weight=%22bold%22 text-anchor=%22middle%22 font-family=%22monospace%22 fill=%22%23111%22%3E/%3C/text%3E%3C/svg%3E")
       16 16,
     pointer;
 }
@@ -744,7 +745,7 @@ section.login[data-p].on {
 .lr {
   position: relative;
   overflow: hidden;
-  border-left: 12px solid var(--y);
+  border-left: 12px solid var(--brand);
   min-height: 420px;
 }
 .tabs {
@@ -772,7 +773,7 @@ section.login[data-p].on {
   transform: scale(1.1) rotate(-2deg);
 }
 .ybox {
-  background: var(--y);
+  background: var(--brand);
   border-radius: 28px;
   padding: 20px 20px 6px;
   width: 100%;
@@ -828,7 +829,7 @@ section.login[data-p].on {
   will-change: transform;
 }
 .tk.y {
-  background: var(--y);
+  background: var(--brand);
   color: #111;
   padding: 0 0.3em;
   border-radius: 12px;
@@ -871,7 +872,7 @@ section.login[data-p].on {
   background: #fdf6b0;
 }
 .hc.l2 {
-  background: #f7df1e;
+  background: #2dd4bf;
 }
 .hc.l3 {
   background: #d9be00;
@@ -913,8 +914,8 @@ section.login[data-p].on {
   border-color: var(--ink);
 }
 #aList button.on {
-  border-color: var(--y);
-  background: var(--y);
+  border-color: var(--brand);
+  background: var(--brand);
   color: #111;
 }
 #aBody h3 {
@@ -972,9 +973,9 @@ section.login[data-p].on {
     color 0.2s;
 }
 .cbh button:hover {
-  background: var(--y);
+  background: var(--brand);
   color: #111;
-  border-color: var(--y);
+  border-color: var(--brand);
   transform: scale(1.08);
 }
 .cb pre {
@@ -995,7 +996,7 @@ section.login[data-p].on {
   animation: up 0.35s;
 }
 .tipb {
-  border-left: 6px solid var(--y);
+  border-left: 6px solid var(--brand);
   background: var(--bg);
   padding: 14px 18px;
   margin: 24px 0;
@@ -1033,7 +1034,7 @@ nav {
 .in .hl,
 .hl.in {
   background-size: 100% 100%;
-  color: var(--y);
+  color: var(--brand);
 }
 :root[data-theme="dark"] .hl {
   background-image: linear-gradient(#000, #000);
@@ -1046,7 +1047,7 @@ nav {
   display: inline-block;
   width: 0.08em;
   height: 0.85em;
-  background: var(--y);
+  background: var(--brand);
   margin-left: 4px;
   animation: blink 1s steps(1) infinite;
 }
@@ -1076,7 +1077,7 @@ nav {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--y);
+  background: var(--brand);
   border: 1px solid var(--ink);
 }
 .ti:hover {
@@ -1090,7 +1091,7 @@ nav {
 }
 .lr path {
   fill: none;
-  stroke: var(--y);
+  stroke: var(--brand);
   stroke-width: 5;
   stroke-linecap: round;
   opacity: 0.55;
@@ -1126,7 +1127,7 @@ nav {
   position: absolute;
   background: var(--bg);
   border: 2px solid var(--ink);
-  box-shadow: 6px 6px 0 var(--y);
+  box-shadow: 6px 6px 0 var(--brand);
   padding: 14px 18px;
   font: 700 1rem var(--mono);
   animation: fl 6s ease-in-out infinite;
@@ -1145,7 +1146,7 @@ nav {
 }
 .bars i {
   width: 12px;
-  background: var(--y);
+  background: var(--brand);
   border: 1px solid var(--ink);
   animation: bar 2s ease-in-out infinite;
   transform-origin: bottom;
@@ -1159,7 +1160,7 @@ nav {
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background: var(--y);
+  background: var(--brand);
   border: 2px solid var(--ink);
   animation: bn 1.2s cubic-bezier(0.3, 0, 0.7, 1) infinite alternate;
 }
@@ -1217,7 +1218,7 @@ footer a:not(.logo):not(.soc) {
   margin: 8px 0;
   font-weight: 500;
   text-decoration: none;
-  background: linear-gradient(var(--y), var(--y)) 0 100%/0 3px no-repeat;
+  background: linear-gradient(var(--brand), var(--brand)) 0 100%/0 3px no-repeat;
   transition:
     background-size 0.35s,
     transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -1233,7 +1234,7 @@ footer a:not(.logo):not(.soc):hover {
   height: 46px;
   margin: 6px 8px 0 0;
   background: #111;
-  color: var(--y);
+  color: var(--brand);
   font: 800 1rem var(--mono);
   text-decoration: none;
   transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -1264,7 +1265,7 @@ footer a:not(.logo):not(.soc):hover {
   }
   .lr {
     border-left: 0;
-    border-top: 12px solid var(--y);
+    border-top: 12px solid var(--brand);
   }
 }
 @media (max-width: 800px) {
@@ -1343,11 +1344,11 @@ footer a:not(.logo):not(.soc):hover {
   border: 2px solid var(--line);
 }
 .dl.d2 {
-  border-color: var(--y);
+  border-color: var(--brand);
 }
 .dl.d3 {
-  background: var(--y);
-  border-color: var(--y);
+  background: var(--brand);
+  border-color: var(--brand);
   color: #111;
 }
 .stt {
@@ -1356,7 +1357,7 @@ footer a:not(.logo):not(.soc):hover {
 }
 .stt.ok {
   opacity: 1;
-  background: linear-gradient(var(--y), var(--y)) 0 95%/100% 3px no-repeat;
+  background: linear-gradient(var(--brand), var(--brand)) 0 95%/100% 3px no-repeat;
 }
 dialog {
   border: 2px solid var(--ink);
@@ -1365,7 +1366,7 @@ dialog {
   padding: 0;
   width: min(560px, 92vw);
   max-height: 90vh;
-  box-shadow: 10px 10px 0 var(--y);
+  box-shadow: 10px 10px 0 var(--brand);
   margin: auto;
 }
 dialog::backdrop {
@@ -1387,7 +1388,7 @@ dialog[open] {
   align-items: center;
   padding: 18px 24px;
   background: var(--pale);
-  border-bottom: 6px solid var(--y);
+  border-bottom: 6px solid var(--brand);
 }
 .cfgh h3 {
   margin: 0;
@@ -1444,8 +1445,8 @@ dialog[open] {
   border-color: var(--ink);
 }
 .langs button[aria-pressed="true"] {
-  border-color: var(--y);
-  box-shadow: inset 0 0 0 2px var(--y);
+  border-color: var(--brand);
+  box-shadow: inset 0 0 0 2px var(--brand);
 }
 .langs svg {
   width: 30px;
@@ -1505,11 +1506,11 @@ dialog[open] {
   background:
     radial-gradient(
       60% 70% at 50% 0%,
-      rgba(247, 223, 30, 0.24),
+      rgba(45, 212, 191, 0.24),
       transparent 70%
     ),
-    linear-gradient(rgba(247, 223, 30, 0.11) 1px, transparent 1px) 0 0/36px 36px,
-    linear-gradient(90deg, rgba(247, 223, 30, 0.11) 1px, transparent 1px) 0
+    linear-gradient(rgba(45, 212, 191, 0.11) 1px, transparent 1px) 0 0/36px 36px,
+    linear-gradient(90deg, rgba(45, 212, 191, 0.11) 1px, transparent 1px) 0
       0/36px 36px;
   -webkit-mask-image: radial-gradient(
     75% 100% at 50% 0%,
@@ -1521,7 +1522,7 @@ dialog[open] {
 :root[data-theme="dark"] .card,
 :root[data-theme="dark"] .mod {
   background: rgba(255, 255, 255, 0.03);
-  box-shadow: 0 0 70px rgba(247, 223, 30, 0.07);
+  box-shadow: 0 0 70px rgba(45, 212, 191, 0.07);
 }
 :root[data-theme="dark"] #lab,
 :root[data-theme="dark"] #act {
@@ -1539,7 +1540,7 @@ dialog[open] {
 }
 .badge {
   display: inline-block;
-  background: rgba(247, 223, 30, 0.14);
+  background: rgba(45, 212, 191, 0.14);
   color: var(--ink);
   border: 1px solid rgba(200, 170, 0, 0.6);
   padding: 2px 10px;
@@ -1549,8 +1550,8 @@ dialog[open] {
   text-transform: uppercase;
 }
 :root[data-theme="dark"] .badge {
-  color: var(--y);
-  border-color: rgba(247, 223, 30, 0.4);
+  color: var(--brand);
+  border-color: rgba(45, 212, 191, 0.4);
 }
 .mods {
   display: grid;
@@ -1575,7 +1576,7 @@ dialog[open] {
 }
 .mod:hover {
   transform: translateY(-6px);
-  border-color: var(--y);
+  border-color: var(--brand);
 }
 .mod b {
   font-size: 1.4rem;
@@ -1589,7 +1590,7 @@ dialog[open] {
   margin: 14px 0;
 }
 .ex.exam {
-  border: 1px dashed var(--y);
+  border: 1px dashed var(--brand);
   margin-top: 12px;
 }
 .cz {
@@ -1607,8 +1608,8 @@ dialog[open] {
 .bl {
   font: inherit;
   background: #1b2330;
-  color: var(--y);
-  border: 1px dashed var(--y);
+  color: var(--brand);
+  border: 1px dashed var(--brand);
   border-radius: 6px;
   padding: 0 6px;
   height: 1.8em;
@@ -1616,7 +1617,7 @@ dialog[open] {
   min-width: 3ch;
 }
 .bl:focus {
-  outline: 2px solid var(--y);
+  outline: 2px solid var(--brand);
   border-style: solid;
 }
 .bl.okb {
@@ -1647,10 +1648,10 @@ dialog[open] {
 }
 .ln:hover {
   transform: translateX(6px);
-  border-color: var(--y);
+  border-color: var(--brand);
 }
 .ln.on {
-  border-color: var(--y);
+  border-color: var(--brand);
 }
 .pool {
   margin-bottom: 14px;
@@ -1687,7 +1688,7 @@ dialog[open] {
 }
 .req code {
   font-family: var(--mono);
-  color: var(--y);
+  color: var(--brand);
   background: #111;
   padding: 1px 6px;
   border-radius: 4px;

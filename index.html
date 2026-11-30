@@ -1,25 +1,28 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <title>JS Motion Lab</title>
+    <title>LabTech</title>
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;800&family=JetBrains+Mono:wght@400;700&display=swap"
     />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/labtech.css" />
   </head>
   <body>
     <header id="hd">
-      <a class="logo" href="#/home" aria-label="JS Motion Lab"
-        ><b>{</b>js<u>_</u><b>}</b></a
+      <a class="logo" href="#/home" aria-label="LabTech"
+        ><b>{</b>Lab<u>Tech</u><b>}</b></a
       >
       <nav aria-label="Main">
         <a href="#/home" data-r="home" data-i18n="n_home"></a
+        ><a href="#/path" data-r="path" data-i18n="n_path"></a
         ><a href="#/learn" data-r="learn" data-i18n="n_learn"></a
         ><a href="#/train" data-r="train" data-i18n="n_train"></a
         ><a href="#/level" data-r="level" data-i18n="n_lvl"></a
@@ -45,7 +48,7 @@
                 cx="8"
                 cy="8"
                 r="3"
-                fill="#F7DF1E"
+                fill="#2dd4bf"
                 stroke="currentColor"
                 stroke-width="2"
               />
@@ -54,7 +57,7 @@
                 cx="16"
                 cy="16"
                 r="3"
-                fill="#F7DF1E"
+                fill="#2dd4bf"
                 stroke="currentColor"
                 stroke-width="2"
               />
@@ -82,17 +85,17 @@
       <div class="wrap">
         <div class="row">
           <p class="brace" aria-hidden="true">{</p>
-          <h1 aria-label="JavaScript"><span id="tw"></span><span class="cur"></span></h1>
+          <h1 aria-label="LabTech"><span id="tw"></span><span class="cur"></span></h1>
         </div>
         <p class="sub rev" data-i18n="sub"></p>
         <div class="btns">
-          <a class="btn p" href="#/train" data-i18n="b_prac"></a
+          <a class="btn p" href="#/path" data-i18n="b_prac"></a
           ><a class="btn" href="#/level" data-i18n="b_disc"></a>
         </div>
       </div>
     </section>
 
-    <section id="intro" class="gray" data-p="home">
+    <section id="intro" class="gray" data-p="retired">
       <div class="wrap">
         <div class="lbl rev">// 01</div>
         <h2 class="rev tw" data-i18n="i_h"></h2>
@@ -108,7 +111,7 @@
       </div>
     </section>
 
-    <section id="why" data-p="home">
+    <section id="why" data-p="retired">
       <div class="wrap split">
         <div>
           <div class="lbl rev">// 02</div>
@@ -132,6 +135,26 @@
             <p class="ok"><b>✓</b> 3/3 tests</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="lobby" class="gray" data-p="home">
+      <div class="wrap">
+        <div class="lbl rev">// lobby</div>
+        <h2 class="rev" id="lbT"></h2>
+        <p class="rev" id="lbP" style="max-width: 680px; font-size: 1.15rem"></p>
+        <div class="techs" id="techs"></div>
+        <div class="feats" id="feats"></div>
+      </div>
+    </section>
+
+    <section id="trail" data-p="path">
+      <div class="wrap">
+        <div class="lbl rev">// trilha</div>
+        <h2 class="rev" id="pthT"></h2>
+        <div id="pthStats" class="pstats"></div>
+        <p id="pthMsg" class="pmsg" role="status" aria-live="polite"></p>
+        <div id="pthBox"></div>
       </div>
     </section>
 
@@ -167,6 +190,7 @@
       <div class="wrap">
         <div class="lbl rev">// 04</div>
         <h2 class="rev tw" data-i18n="t_h"></h2>
+        <a class="btn" href="#/path" style="margin-bottom:14px">← <span data-i18n="n_path"></span></a>
         <div class="chips" id="chips" role="group"></div>
         <div id="list"></div>
 <div id="act"><div class="ah"><h3 id="aT"></h3><div id="aD"></div></div><div id="aB"></div><div class="acts"><button class="btn p" id="aChk" data-i18n="check"></button><button class="btn" id="aHint" data-i18n="hint"></button><button class="btn" id="aRst" data-i18n="reset"></button><button class="btn" id="aNext" data-i18n="next"></button></div><div class="fb" id="aFb"></div></div>
@@ -249,8 +273,8 @@
         <button class="btn p" id="lgGo"></button>
         <p id="lgMsg" role="status"></p>
         <p class="note" data-i18n="lg_note"></p>
-        <a class="logo" href="#/home" aria-label="JS Motion Lab"
-          ><b>{</b>js<u>_</u><b>}</b></a
+        <a class="logo" href="#/home" aria-label="LabTech"
+          ><b>{</b>Lab<u>Tech</u><b>}</b></a
         >
       </div>
       <div class="lr" id="stage">
@@ -312,14 +336,14 @@
         <path
           d="M0 30C240-10 480 70 720 30S1200-10 1440 30"
           fill="none"
-          stroke="#F7DF1E"
+          stroke="#2dd4bf"
           stroke-width="6"
         />
       </svg>
       <div class="fw">
         <div>
-          <a class="logo xl" href="#/home" aria-label="JS Motion Lab"
-            ><b>{</b>js<u>_</u><b>}</b></a
+          <a class="logo xl" href="#/home" aria-label="LabTech"
+            ><b>{</b>Lab<u>Tech</u><b>}</b></a
           >
           <p data-i18n="f_tag" style="font-size: 1.3rem; font-weight: 700"></p>
           <a
@@ -409,5 +433,6 @@
       </div>
     </dialog>
     <script src="js/script.js" defer></script>
+    <script src="js/labtech.js" defer></script>
   </body>
 </html>
